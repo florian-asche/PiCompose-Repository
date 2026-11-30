@@ -5,44 +5,44 @@ Origin: PiCompose
 Label: PiCompose Nightly
 Suite: trixie-nightly
 Codename: trixie-nightly
-Date: Mon, 30 Nov 2026 00:30:45 UTC
+Date: Mon, 30 Nov 2026 01:00:39 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: PiCompose packages (nightly builds from main)
 MD5Sum:
- 7c037d91dcb6f7e55475b25e9b161da8 8098 main/binary-amd64/Packages
- ace51b790fa8c2700e8e1bfcc8ff56d4 2645 main/binary-amd64/Packages.gz
+ 3b8569f24d5ed7da7debe40002a8f40b 8098 main/binary-amd64/Packages
+ a5eb5f6742ed368e82645ed7b34cdb06 2644 main/binary-amd64/Packages.gz
  52ea3128345a1195dace5aadd3bbde26 162 main/binary-amd64/Release
- b90f9d60a439f788ff08be33dbb5f320 9750 main/binary-arm64/Packages
- 6f76f5ff12bf054bf2641a86284da7ab 3133 main/binary-arm64/Packages.gz
+ c20f5432b519dceb57816bbff3fb8a85 9750 main/binary-arm64/Packages
+ ca48a0dcc95b0d9260409f85fb39e865 3132 main/binary-arm64/Packages.gz
  32ac71f5d0acc6ec6ef625e3245577aa 162 main/binary-arm64/Release
- c4ea3582e02cadb028050afdb58a44d5 7369 main/binary-armhf/Packages
- 88fba51091048ff1a946e4480a1137d0 2409 main/binary-armhf/Packages.gz
+ c878f608b0c5a2415c04f7a61084bc4c 7369 main/binary-armhf/Packages
+ eb69894842d9f485a8de89de448042d9 2409 main/binary-armhf/Packages.gz
  09c8a299f44b5d4b7aa3361c88b78e3c 162 main/binary-armhf/Release
 SHA1:
- b0e77c8bc7386e06ae4a90aaa7036daafe903283 8098 main/binary-amd64/Packages
- 39769c8632d449ed4072efbdbb053f72cc87fd27 2645 main/binary-amd64/Packages.gz
+ ce6f54880c9559632d4917e11e73fae9f709d38d 8098 main/binary-amd64/Packages
+ 2e0259a9914351f977420ebbe9b1cd66476abd18 2644 main/binary-amd64/Packages.gz
  4ac2c3c6bb5466cf624abe5d7772578107b8dc2e 162 main/binary-amd64/Release
- 3333bf3681d7ca2266dcb63f902a2ade307921f3 9750 main/binary-arm64/Packages
- 4cdb809d45ef4468ff62d8b231ba8362ab6392ba 3133 main/binary-arm64/Packages.gz
+ 05415aa9f7344ad6b2f2905faa73728c885bf48d 9750 main/binary-arm64/Packages
+ ed2826b4ee259deb0c0e9f1ef1e7266953fd9c43 3132 main/binary-arm64/Packages.gz
  faa73514e3ada28f541a02c288ae1937d00f61ab 162 main/binary-arm64/Release
- 8b79eccc29c937f05d27f5ae5b0ad21f9abde5f5 7369 main/binary-armhf/Packages
- 9678a455ced3bc3512b35a830ad1704b908f028b 2409 main/binary-armhf/Packages.gz
+ 797dbd32f798967ef276c7c819bc4f80e02ed773 7369 main/binary-armhf/Packages
+ d6a81270b81437289eba6a679ebaacecc89e80e0 2409 main/binary-armhf/Packages.gz
  aac161f81b171e1a2eeebfea61d61a8bc74c693a 162 main/binary-armhf/Release
 SHA256:
- 00f6a0fd1e8a2cff651d93b05675e6257c022361f845bd23c9571c426d67cda2 8098 main/binary-amd64/Packages
- d72a57d8094194abb5aa81c0dd4b6b12b6619c20885787e0530f11db37ad7805 2645 main/binary-amd64/Packages.gz
+ 905f14cd34a29746a7bb1188b2a2aced0ee63dccb25d1520fb5f9920673d71d1 8098 main/binary-amd64/Packages
+ 73f2be3e6ea3f06923b0601b71256dcd1ec9b4859b352c378f91cbd038a8aeb4 2644 main/binary-amd64/Packages.gz
  978037e56379b7410923451c41824094eaf5ab8b3da7dfdf97bf056017b6a6f8 162 main/binary-amd64/Release
- 470d362a41c414acb0e79bd76d7d4e849aef35a185a26bb55bf59e87f89a9cec 9750 main/binary-arm64/Packages
- faa3da2fc03e945e08a44b07834d7c59261e037187ad66baecdb1aebbdb8ecb1 3133 main/binary-arm64/Packages.gz
+ c42fba0b31a2df00f6a868c827c82d581d5dc97aa4c8d2cd4266b6706f0f9712 9750 main/binary-arm64/Packages
+ a67530999fc3c1b8f5432cab657b6efbf2886969aef8b55b19b0bdeedd9081e6 3132 main/binary-arm64/Packages.gz
  e3f938dfe780310b1a9937607f01d29aef20b37a385d2e28a2be07906d471cbf 162 main/binary-arm64/Release
- ee7dd916cdd7858f585bac0b8e7287ac7091461b480d580036f9dbb6b842cac7 7369 main/binary-armhf/Packages
- ef66b65531a5057b50e026852d6e717b8f2ff2ce4bb09ac7f5cab029a980ac10 2409 main/binary-armhf/Packages.gz
+ b112ce65acf6cb3e7697b2a4b3986e1b3be9e1f0e5b74f1c9c22bd9f7608769c 7369 main/binary-armhf/Packages
+ c20465dfe165813a97e3633a5d4f632d3df1c5cee7b08eb0d839e0e8353e6614 2409 main/binary-armhf/Packages.gz
  68f4d7a4afb03607d5ebefe1da4c6734a2347c3034c876fb9b01048b8241b10b 162 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTKO0huF8CXviKd/0ezcRNgfUWcFQUCawzDtQAKCRCzcRNgfUWc
-FcByAPwIqi1pzx42lgI9ZlNc4uToP6TOK5Hxtq63UZGPVh36/QEAh6plSGC4X7YU
-fVQJ/S7QKy2DUphwAed7TciRTuWHOwA=
-=Ylyc
+iHUEARYKAB0WIQTKO0huF8CXviKd/0ezcRNgfUWcFQUCawzKtwAKCRCzcRNgfUWc
+FVt9AQCc1hcUfPc3Tr/dGoe0dtbi6dyCZDxu0Rgw3hf4PMEh4QEA6rrX1MVRPAiD
+PkC5qDdB9JQQJF2j8Bh3T4gjYzb5XQs=
+=ckzf
 -----END PGP SIGNATURE-----

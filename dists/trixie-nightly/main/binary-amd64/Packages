@@ -67,7 +67,7 @@ Description: PiCompose driver for the ReSpeaker 2-Mics Pi HAT (version 1)
  can be installed.
 
 Package: picompose-driver-2michat-v2
-Version: 0.2.1
+Version: 0.3.0
 Architecture: all
 Maintainer: Florian Asche <github@florian-asche.de>
 Installed-Size: 27
@@ -77,11 +77,11 @@ Provides: picompose-audio-driver
 Homepage: https://github.com/florian-asche/PiCompose-Package-Driver-2MicHat-V2
 Priority: optional
 Section: sound
-Filename: pool/main/p/picompose-driver-2michat-v2/picompose-driver-2michat-v2_0.2.1_all.deb
-Size: 4968
-SHA256: 8aa00af2ce084b4f13f26f744547b9d2533f8280138556e4748fd2fb8e715f52
-SHA1: 37091eb7318bba897e1641d75a037bc1382f7bb7
-MD5sum: cd7363c4f817fc19c02e89725566bff7
+Filename: pool/main/p/picompose-driver-2michat-v2/picompose-driver-2michat-v2_0.3.0_all.deb
+Size: 5008
+SHA256: cc4e211cddc6f58fcfb1373a09e853dd2e2693ffd5fb7756461d8b7a0f071e13
+SHA1: b3689ff555b62fcb6a0d5c40e77531c3aff32aba
+MD5sum: 53535d8ae0f6bd2d1cec9f7a1a0ab7ca
 Description: PiCompose driver for the ReSpeaker 2-Mics Pi HAT V2.0
  Device tree overlay for the ReSpeaker 2-Mics Pi HAT V2.0,
  which has a TLV320AIC3104 codec. The kernel already has the driver for the
