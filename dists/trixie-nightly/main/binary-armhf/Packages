@@ -143,18 +143,18 @@ Description: PiCompose audio setup for the ReSpeaker Lite
  can be installed.
 
 Package: picompose-software-ha-satellite
-Version: 0.8.1
+Version: 1.0.0
 Architecture: all
 Maintainer: Florian Asche <github@florian-asche.de>
-Installed-Size: 61
+Installed-Size: 63
 Homepage: https://github.com/florian-asche/PiCompose-Package-Software-HA-Satellite
 Priority: optional
 Section: admin
-Filename: pool/main/p/picompose-software-ha-satellite/picompose-software-ha-satellite_0.8.1_all.deb
-Size: 14048
-SHA256: efcb32c2d6c9776d0a4346bcc9f886b8d5baf1a4b3c2bc3c0b5e070d30850e75
-SHA1: 673d05dbc2bfacdcab035878d4e3bfbbd5599b41
-MD5sum: bda3e702e9ca1ce04746ad896b1ccbf3
+Filename: pool/main/p/picompose-software-ha-satellite/picompose-software-ha-satellite_1.0.0_all.deb
+Size: 14320
+SHA256: bf584739a5da9a7abee88b7abbf7edf49d1a01f6c6c1e0e85424fb661ef581d3
+SHA1: 12bc0d120741933524f1d7f3ef5eb3d5270e3840
+MD5sum: 62aefb8c299af1fd211ecf210d17522e
 Description: Home Assistant voice satellite for PiCompose
  Compose projects that turn a PiCompose system into a Home Assistant voice
  satellite: the Linux voice assistant, a Snapcast client, a Music Assistant
